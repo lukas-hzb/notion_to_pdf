@@ -57,11 +57,11 @@
   },
   "devDependencies": {
     "@types/katex": "0.16.8",
-    "@types/node": "26.6.3",
+    "@types/node": "26.6.11",
     "@types/yauzl": "3.4.0",
-    "electron": "44.10.0",
+    "electron": "45.5.0",
     "esbuild": "0.28.2",
     "typescript": "7.0.2",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
